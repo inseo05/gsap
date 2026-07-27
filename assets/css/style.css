@@ -1,0 +1,101 @@
+*{
+        padding:0;
+        margin:0;
+    }
+    li{
+        list-style: none;
+    }
+    section{
+        height: 100vh;
+        background: rgb(32, 32, 32);
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    /* sec01 */
+    .con01 .title {
+        font-size: 120px;
+        text-transform: uppercase;
+    }
+
+    .con01 .title span {
+        -webkit-text-stroke: 2px #b1dd40;
+        color: transparent;
+        display: block;
+    }
+    
+    /* sec02 */
+    .con02 ul{
+        display: flex;
+        width: 70%;
+        justify-content: space-between;
+        color: #23282a;
+        font-weight: bold;
+    }
+
+    .con02 ul li {
+        width: 22%;
+        background: #fed700;
+        height: 300px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* sec03 */
+    .con03 {
+        /* 밑에 있다가 올라오기 위해서 */
+        position:relative;
+        /* 넘치는 부분은 숨기기 위해서 */
+        overflow: hidden;
+        margin-bottom: 2000px;
+    }
+
+    .con03 .contitle {
+        -webkit-text-stroke: 2px #b1dd40;
+        color: transparent;
+        font-size: 100px;
+    }
+
+    .con03 span {
+        display: block;
+        width: 250px;
+        height: 350px;
+        background: #fee8b0;
+
+        /* 요소를 정중앙으로 */
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #333;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    .con03 span.a {
+        transform: translate(-50%, -50%) rotate(-12deg);
+    }
+    .con03 span.b {
+        transform: translate(-50%, -50%) rotate(-15deg);
+        background: #ffbbcc;
+    }
+    .con03 span.c {
+        transform: translate(-50%, -50%) rotate(18deg);
+        background: #ffcccc;
+    }
+    .con03 span.d {
+        transform: translate(-50%, -50%) rotate(18deg);
+        background: #bf9773;
+    }
+    .con03 span.e {
+        transform: translate(-50%, -50%) rotate(-3deg);
+        background: #d9eccb;
+    }
